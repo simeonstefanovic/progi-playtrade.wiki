@@ -16,6 +16,18 @@
 > + za voditelja tima je odabran Simeon Stefanović
 > + iskomunicirane su želje po pitanju podjele poslova
 
+### 3. sastanak
++ Datum: 28. listopada 2025. 
++ Prisustvovali: B.Di Giusto, S.Džidžić, M.Langer, S.Stefanović, D.Zlodi, L.Zorčić
++ Teme sastanka:
+> + članovima tima su podjeljene okvirne kategorije posla (frontend, backend i baza podataka) te je ostavljeno na članovima u istim kategorijama da međusobno dogovore daljnju podjelu poslova unutar kategorije
+
+### 4. sastanak
++ Datum: 11. studenog 2025.
++ Prisustvovali: B.Di Giusto, S.Džidžić, M.Langer, S.Stefanović, D.Zlodi, L.Zorčić
++ Teme sastanka: 
+> + podijeljeni su poslovi prije prve predaje zadatka (završetak dokumentacije, ostatak frontenda, backenda, spajanje s bazom te popravak pogreške koja onemogućava prijavu korisnika na laptopu)
+
 # Plan rada
 
 # Tablica aktivnosti
