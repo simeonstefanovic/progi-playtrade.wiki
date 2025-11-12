@@ -47,3 +47,7 @@
 | Backend |  |  |  |  |  |  |
 | Baza podataka |  |  |  |  |  |  |
 | Izrada prezentacije |  |  |  |  |  |  |
+
+# Dijagram pregleda promjena
+
+# Ključni izazovi i rješenja
