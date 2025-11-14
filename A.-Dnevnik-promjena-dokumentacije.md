@@ -8,4 +8,4 @@
 | 5. | Dovršen kostur | Malka Langer | 13.11.2025 |
 | 6. | Napravljene upute za puštanje u pogon | Stjepan Džidžić | 13.11.2025 |
 | 7. | Napravljena sekcija o bazi podataka | Dorijan Zlodi | 13.11.2025 |
-| 8. |  |  |  |
+| 8. | Dokumentirano ispitivanje komponenata i sustava | Malka Langer | 14.11.2025 |
