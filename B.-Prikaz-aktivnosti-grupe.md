@@ -42,12 +42,12 @@
 | Sekvencijski dijagrami |  |  |  | 1 |  |  |
 | Opis ostalih zahtjeva |  |  | 1 |  |  |  |
 | Arhitektura i dizajn sustava |  | 3 |  |  |  |  |
-| Baza podataka |  |  |  |  | 5 | 2 |
+| Baza podataka |  |  |  | 1 | 6 | 2 |
 | Dijagram razreda | 2 | 1 |  |  |  |  |
 | Dijagram stanja |  | 1 |  |  |  |  |
 | Dijagram aktivnosti | 1 | 1 | 1 | 1 | 1 | 1 |
 | Dijagram komponenti |  | 2 |  |  |  |  |
-| Korištene tehnologije i alati | 2 |  |  |  |  |  |
+| Korištene tehnologije i alati | 2 |  |  |  | 2 |  |
 | Ispitivanje programskog rješenja |  |  | 5 |  |  | 1 |
 | Dijagram razmještaja | 1 | 1 |  |  |  |  |
 | Upute za puštanje u pogon |  |  |  |  | 2 |  |
@@ -57,7 +57,6 @@
 | Dizajn |  | 1 | 1 |  |  | 1 |
 | Frontend |  | 2 | 1 |  |  | 1 |
 | Backend | 4 |  |  | 5 | 2 |  |
-| Baza podataka |  |  |  | 1 | 3 |  |
 | Izrada prezentacije |  |  |  |  |  |  |
 
 # Dijagram pregleda promjena
