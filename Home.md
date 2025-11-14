@@ -11,8 +11,3 @@
 **Tim 1**
 
 **Nastavnik: Marko Horvat**
-
-
-
-
-    Tim1
