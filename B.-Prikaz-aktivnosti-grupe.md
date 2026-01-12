@@ -29,7 +29,8 @@
 > + podijeljeni su poslovi prije prve predaje zadatka (završetak dokumentacije, ostatak frontenda, backenda, spajanje s bazom te popravak pogreške koja onemogućava prijavu korisnika na laptopu)
 
 # Plan rada
-<img width="2100" height="250" alt="image" src="https://github.com/user-attachments/assets/9840c77e-b697-49b3-99c2-41ce7d04d9ca" />
+<img width="1169" height="221" alt="image" src="https://github.com/user-attachments/assets/73711a5a-f7bc-4ceb-a236-d2637cf7ef37" />
+
 
 # Tablica aktivnosti
 
