@@ -26,7 +26,7 @@ U ranim fazama projekta komunikacija unutar tima nije bila dovoljno strukturiran
 
 ### 2) Tehnički (implementacijski) izazovi
 
-Tehnički izazovi prvenstveno su proizlazili iz nedovoljne upoznatosti članova tima s radnim okvirima Spring Boot (backend) i React (frontend), koji su bili obvezni za izradu projekta. Prvih 4–5 tjedana bilo je velikim dijelom posvećeno upoznavanju s tehnologijama, postavljanju razvojnog okruženja i razumijevanju arhitekture aplikacije.
+Tehnički izazovi prvenstveno su proizlazili iz nedovoljne upoznatosti članova tima s radnim okvirima Flask (backend) i React (frontend), koji su bili obvezni za izradu projekta. Prvih 4–5 tjedana bilo je velikim dijelom posvećeno upoznavanju s tehnologijama, postavljanju razvojnog okruženja i razumijevanju arhitekture aplikacije.
 
 Kako je projekt sazrijevao, fokus problema se pomaknuo na integraciju pojedinih komponenti sustava – povezivanje baze podataka, backend logike i frontend prikaza. Za rješavanje takvih problema organizirali smo zajedničke sastanke na kojima smo analizirali problem od njegovog izvora (npr. strukture baze podataka) do krajnjeg prikaza na korisničkom sučelju.
 
@@ -52,7 +52,7 @@ CSS-a, Jave i SQL-a
 
 oblikovanja i modeliranja baza podataka
 
-rada s radnim okvirima React i Spring Boot
+rada s radnim okvirima React i Flask
 
 timskog rada, vođenja projekta i dokumentiranja programske potpore
 
