@@ -36,9 +36,9 @@
 
 | komponenta aktivnosti | B.Di Giusto | S.Džidžić | M.Langer | S.Stefanović | D.Zlodi | L.Zorčić |
 | --- | --- | --- | --- | --- | --- | --- | 
-| Upravljanje projektom | 1 |  |  | 1 |  |  |
+| Upravljanje projektom | 2 |  |  | 4 |  |  |
 | Opis projektnog zadatka |  | 1 | 3 | 1 |  | 1 |
-| Funkcionalni zahtjevi |  | 1 |  | 1 |  | 3 |
+| Funkcionalni zahtjevi |  | 20 |  | 15 |  | 22 |
 | Opis pojedinih obrazaca | 1 | 1 |  |  |  | 1 |
 | Dijagram obrazaca |  |  |  | 1 |  |  |
 | Sekvencijski dijagrami |  |  |  | 1 |  |  |
@@ -49,16 +49,16 @@
 | Dijagram stanja |  | 1 |  |  |  |  |
 | Dijagram aktivnosti | 1 | 1 | 1 | 1 | 1 | 1 |
 | Dijagram komponenti |  | 2 |  |  |  |  |
-| Korištene tehnologije i alati | 2 |  |  |  | 2 |  |
-| Ispitivanje programskog rješenja |  |  | 5 |  |  | 1 |
+| Korištene tehnologije i alati | 30 |  |  |  | 20 |  |
+| Ispitivanje programskog rješenja |25  |  | 27 |  |  | 15 |
 | Dijagram razmještaja | 1 | 1 |  |  |  |  |
 | Upute za puštanje u pogon |  |  |  |  | 2 |  |
 | Dnevnik sastajanja |  |  | 1 |  |  |  |
-| Zaključak i budući rad |  |  |  |  |  |  |
+| Zaključak i budući rad | 1 | 1 | 1 | 1 | 1 |1  |
 | Popis literature |  |  |  |  |  |  |
-| Dizajn |  | 1 | 1 |  |  | 1 |
-| Frontend |  | 2 | 1 |  |  | 1 |
-| Backend | 4 |  |  | 5 | 2 |  |
+| Dizajn |  | 12 | 10 |  |  | 15|
+| Frontend |  | 10 | 7 |  |  | 9 |
+| Backend | 4 |  |  | 12 | 14 |  |
 | Izrada prezentacije |  |  |  |  |  |  |
 
 # Dijagram pregleda promjena
