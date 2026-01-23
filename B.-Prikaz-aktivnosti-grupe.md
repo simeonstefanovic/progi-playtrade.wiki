@@ -36,29 +36,29 @@
 
 | komponenta aktivnosti | B.Di Giusto | S.Džidžić | M.Langer | S.Stefanović | D.Zlodi | L.Zorčić |
 | --- | --- | --- | --- | --- | --- | --- | 
-| Upravljanje projektom | 2 |  |  | 4 |  |  |
-| Opis projektnog zadatka |  | 1 | 3 | 1 |  | 1 |
-| Funkcionalni zahtjevi |  | 20 |  | 15 |  | 22 |
-| Opis pojedinih obrazaca | 1 | 1 |  |  |  | 1 |
-| Dijagram obrazaca |  |  |  | 1 |  |  |
-| Sekvencijski dijagrami |  |  |  | 1 |  |  |
-| Opis ostalih zahtjeva |  |  | 1 |  |  |  |
-| Arhitektura i dizajn sustava |  | 3 |  |  |  |  |
-| Baza podataka |  |  |  | 1 | 6 | 2 |
-| Dijagram razreda | 2 | 1 |  |  |  |  |
-| Dijagram stanja |  | 1 |  |  |  |  |
+| Upravljanje projektom | 3 |  |  | 6 | 3 |  |
+| Opis projektnog zadatka | 3 | 2 | 3 | 2 | 2 | 2 |
+| Funkcionalni zahtjevi | 2 | 2 | 2 | 2 | 2 | 2 |
+| Opis pojedinih obrazaca | 2 | 2 |  |  | 2 | 2 |
+| Dijagram obrazaca | 2 |  |  | 2 |  | 1 |
+| Sekvencijski dijagrami | 2 |  |  | 2 | 1 |  |
+| Opis ostalih zahtjeva | 1 |  | 1 | 1 |  |  |
+| Arhitektura i dizajn sustava |  | 6 |  | 2 | 4 | 2 |
+| Baza podataka |  | 4 |  | 2 | 10 |  |
+| Dijagram razreda | 2 | 2 |  |  |  | 1 |
+| Dijagram stanja |  | 2 | 2 |  |  | 1 |
 | Dijagram aktivnosti | 1 | 1 | 1 | 1 | 1 | 1 |
-| Dijagram komponenti |  | 2 |  |  |  |  |
-| Korištene tehnologije i alati | 20 |23  | 21 | 27 | 20 | 24 |
-| Ispitivanje programskog rješenja |25  |  | 27 |  |  | 15 |
-| Dijagram razmještaja | 1 | 1 |  |  |  |  |
-| Upute za puštanje u pogon |  |  |  |  | 2 |  |
-| Dnevnik sastajanja |  |  | 1 |  |  |  |
-| Zaključak i budući rad | 1 | 1 | 1 | 1 | 1 |1  |
+| Dijagram komponenti | 2 | 2 | 2 |  |  | 1 |
+| Korištene tehnologije i alati | 5 | 8 | 5 | 5 | 6 | 5 |
+| Ispitivanje programskog rješenja | 8 |  | 5 | 3 | 3 | 3 |
+| Dijagram razmještaja | 2 | 2 |  |  |  |  |
+| Upute za puštanje u pogon |  | 2 |  |  |  |  |
+| Dnevnik sastajanja | 1 |  | 1 |  |  |  |
+| Zaključak i budući rad | 1 | 1 | 2 | 1 | 1 |1  |
 | Popis literature |  |  |  |  |  |  |
-| Dizajn |  | 12 | 10 |  |  | 15|
-| Frontend |  | 10 | 7 |  |  | 9 |
-| Backend | 4 |  |  | 12 | 14 |  |
+| Dizajn |  | 2 | 12 |  |  | 15 |
+| Frontend | 2 | 4 | 12 | 4 | 2 | 15 |
+| Backend | 10 | 8 |  | 23 | 10 |  |
 | Izrada prezentacije | 1 | 1 | 1 | 1 | 1 | 1 |
 
 # Dijagram pregleda promjena
