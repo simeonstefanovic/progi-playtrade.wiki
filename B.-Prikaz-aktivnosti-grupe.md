@@ -59,7 +59,7 @@
 | Dizajn |  | 12 | 10 |  |  | 15|
 | Frontend |  | 10 | 7 |  |  | 9 |
 | Backend | 4 |  |  | 12 | 14 |  |
-| Izrada prezentacije |  |  |  |  |  |  |
+| Izrada prezentacije | 1 | 1 | 1 | 1 | 1 | 1 |
 
 # Dijagram pregleda promjena
 
