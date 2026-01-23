@@ -28,6 +28,54 @@
 + Teme sastanka: 
 > + podijeljeni su poslovi prije prve predaje zadatka (završetak dokumentacije, ostatak frontenda, backenda, spajanje s bazom te popravak pogreške koja onemogućava prijavu korisnika na laptopu)
 
+### 5. sastanak
++ Datum: 25. studenog 2025.
++ Prisustvovali: B. Di Giusto, S. Džidić, M. Langer, S. Stefanović, D. Zlodi, L. Zorčić
++ Teme sastanka:
+> + rasprava o trenutnom stanju razvoja aplikacije, definirani osnovni funkcijski i nefunkcijski zahtjevi, dogovor oko daljnje implementacije frontenda i backenda
+
+### 6. sastanak
++ Datum: 2. prosinca 2025.
++ Prisustvovali: B. Di Giusto, S. Džidić, M. Langer, S. Stefanović, D. Zlodi, L. Zorčić
++ Teme sastanka:
+> + prezentiranje dosadašnjeg napretka projekta, konzultacije s voditeljem vezane uz arhitekturu aplikacije, rasprava o integraciji baze podataka
+
+### 7. sastanak
++ Datum: 9. prosinca 2025.
++ Prisustvovali: B. Di Giusto, M. Langer, S. Stefanović
++ Teme sastanka:
+> + pregled implementiranih funkcionalnosti, dogovor oko podjele preostalih zadataka, planiranje završetka prvog razvojnog ciklusa
+
+### 8. sastanak
++ Datum: 16. prosinca 2025.
++ Prisustvovali: B. Di Giusto, S. Džidić, M. Langer, S. Stefanović, D. Zlodi, L. Zorčić
++ Teme sastanka:
+> + daljnja raspodjela poslova unutar tima, dogovor oko funkcionalnosti koje ulaze u prvu verziju aplikacije, priprema za demonstraciju aplikacije
+
+### 9. sastanak
++ Datum: 6. siječnja 2026.
++ Prisustvovali: B. Di Giusto, S. Džidić
++ Teme sastanka:
+> + spajanje frontend i backend dijela aplikacije, rasprava o deployu aplikacije, dogovor vezan uz konfiguraciju osjetljivih podataka
+
+### 10. sastanak
++ Datum: 13. siječnja 2026.
++ Prisustvovali: B. Di Giusto, S. Džidić, M. Langer, S. Stefanović, D. Zlodi, L. Zorčić
++ Teme sastanka:
+> + pregled funkcionalnosti aplikacije prije završne predaje, rasprava o korištenju Seleniuma za testiranje aplikacije, dogovor oko testnih scenarija i dokumentacije
+
+### 11. sastanak
++ Datum: 20. siječnja 2026.
++ Prisustvovali: B. Di Giusto, S. Džidić, M. Langer, S. Stefanović, D. Zlodi, L. Zorčić
++ Teme sastanka:
+> + testiranje aplikacije i ispravljanje uočenih grešaka, provjera točnosti dijagrama i dokumentacije, završna raspodjela preostalih obaveza
+
+### 12. sastanak
++ Datum: 22. siječnja 2026.
++ Prisustvovali: B. Di Giusto, S. Džidić, M. Langer, S. Stefanović, D. Zlodi, L. Zorčić
++ Teme sastanka:
+> + završna provjera funkcionalnosti aplikacije, finalna verzija dokumentacije, priprema za završnu prezentaciju projekta
+
 # Plan rada
 <img width="1169" height="221" alt="image" src="https://github.com/user-attachments/assets/73711a5a-f7bc-4ceb-a236-d2637cf7ef37" />
 
