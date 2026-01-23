@@ -49,7 +49,7 @@
 | Dijagram stanja |  | 1 |  |  |  |  |
 | Dijagram aktivnosti | 1 | 1 | 1 | 1 | 1 | 1 |
 | Dijagram komponenti |  | 2 |  |  |  |  |
-| Korištene tehnologije i alati | 30 |  |  |  | 20 |  |
+| Korištene tehnologije i alati | 20 |23  | 21 | 27 | 20 | 24 |
 | Ispitivanje programskog rješenja |25  |  | 27 |  |  | 15 |
 | Dijagram razmještaja | 1 | 1 |  |  |  |  |
 | Upute za puštanje u pogon |  |  |  |  | 2 |  |
