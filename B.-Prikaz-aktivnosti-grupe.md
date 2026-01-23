@@ -109,6 +109,36 @@
 | Backend | 10 | 8 |  | 23 | 10 |  |
 | Izrada prezentacije | 1 | 1 | 1 | 1 | 1 | 1 |
 
-# Dijagram pregleda promjena
+## Ključni izazovi i rješenja
 
-# Ključni izazovi i rješenja
+Tijekom razvoja aplikacije tim se susreo s nizom tehničkih i organizacijskih izazova koji su tipični za razvoj web aplikacija temeljnih na više tehnologija (React, Flask, PostgreSQL i Selenium). U nastavku su opisani najvažniji izazovi te općenita rješenja koja su primijenjena.
+
+### Integracija frontenda i backenda
+
+Jedan od ključnih izazova bio je usklađivanje komunikacije između React frontenda i Flask backenda. Budući da se radi o odvojenim slojevima aplikacije, bilo je potrebno jasno definirati strukturu REST API-ja, formate zahtjeva i odgovora te pravilno rukovati greškama.
+Rješenje je pronađeno u dosljednoj upotrebi JSON formata, jasnom definiranju API ruta te postupnom testiranju komunikacije između slojeva tijekom razvoja.
+
+### Upravljanje autentifikacijom i pristupom korisnika
+
+Implementacija autentifikacije i kontrole pristupa predstavljala je dodatni izazov, osobito u dijelu razlikovanja javnih i privatnih ruta aplikacije. Bilo je potrebno osigurati da određene stranice i funkcionalnosti budu dostupne isključivo prijavljenim korisnicima.
+Ovaj problem riješen je uvođenjem mehanizama za zaštitu ruta na frontend strani te provjerom korisničkog statusa na backendu.
+
+### Rad s bazom podataka
+
+Dizajn baze podataka i povezivanje aplikacije s PostgreSQL bazom zahtijevali su pažljivo planiranje strukture podataka. Poseban izazov bio je osigurati dosljednost i integritet podataka prilikom dodavanja, izmjene i dohvaćanja zapisa.
+Rješenje se temeljilo na jasnom modeliranju podataka te centraliziranom pristupu bazi kroz backend sloj aplikacije.
+
+### Dinamičko ponašanje korisničkog sučelja
+
+Frontend aplikacija razvijena u Reactu koristi dinamičko učitavanje sadržaja, što može uzrokovati probleme pri testiranju i sinkronizaciji prikaza. Elementi se često ne pojavljuju odmah nakon korisničke akcije, što otežava pouzdanu provjeru stanja aplikacije.
+Ovaj izazov ublažen je pravilnim upravljanjem stanjima aplikacije te korištenjem mehanizama za čekanje prilikom testiranja.
+
+### Automatizirano testiranje aplikacije
+
+Uvođenje automatiziranog testiranja pomoću Seleniuma predstavljalo je dodatni tehnički izazov, budući da je bilo potrebno prilagoditi testove dinamičkom ponašanju aplikacije i promjenama u korisničkom sučelju.
+Rješenje je pronađeno u izradi osnovnih testnih scenarija koji provjeravaju ključne korisničke tokove aplikacije, čime je omogućena brza provjera ispravnosti aplikacije nakon izmjena u kodu.
+
+### Organizacija timskog rada
+
+Osim tehničkih izazova, važan aspekt projekta bila je koordinacija rada više članova tima. Podjela zadataka, usklađivanje termina i integracija rada različitih članova zahtijevali su dodatnu pažnju.
+Ovaj izazov riješen je redovitom komunikacijom, jasno definiranim zadacima te korištenjem zajedničkih alata za suradnju.
